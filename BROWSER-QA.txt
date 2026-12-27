@@ -1,0 +1,105 @@
+INITIAL LEGENDS XI
+Ibrahimović
+Kaká
+Pelé
+STORM
+0
+0
+BLAZE
+00:00
+1ST
+→
+CONTROLS
+العربية
+MATCH LENGTH
+2 × 01:30
+2
+MIN
+3
+MIN
+5
+MIN
+10
+MIN
+15
+MIN
+KICK OFF
+Enter
+9
+IBRAHIMOVIĆ
+CF
+9
+PELÉ
+CF
+CAPTURE 01-kickoff-menu
+AFTER KICK Kaká
+Ibrahimović
+Ronaldinho
+STORM
+0
+0
+BLAZE
+00:40
+1ST
+→
+CONTROLS
+العربية
+10
+KAKÁ
+CM
+11
+RONALDINHO
+W
+CAPTURE 02-match-action
+CAPTURE 03-match-play
+PAUSE STORM
+0
+1
+BLAZE
+03:38
+1ST
+→
+CONTROLS
+العربية
+1
+BUFFON
+GK
+9
+PELÉ
+CF
+MATCH PAUSED
+STORM
+0
+–
+1
+BLAZE
+03:38
+1st
+37%
+Possession
+63%
+0
+Shots
+1
+0
+Saves
+0
+2
+Passes
+3
+Match length
+3 min
+2 × 01:30
+RESUME
+LINEUPS
+CONTROLS
+DIFFICULTY
+Regular
+CAMERA
+Balanced
+العربية
+NEW MATCH
+CAPTURE 04-pause-menu
+CAPTURE 05-lineups
+LINEUPS CHECKED
+ERRORS [] BLOCKED []
